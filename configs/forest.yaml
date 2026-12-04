@@ -1,0 +1,3 @@
+model_type: forest
+forest_depth: 8
+forest_trees: 60
