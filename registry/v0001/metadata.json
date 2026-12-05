@@ -1,0 +1,53 @@
+{
+  "sweep_id": "0f213297f9a44abb908a6e20b53273f8",
+  "name": "logistic_C10",
+  "stage": "candidate",
+  "settings": {
+    "seed": 42,
+    "model_type": "logistic",
+    "logistic_c": 10.0,
+    "forest_depth": 6,
+    "forest_trees": 60,
+    "threshold": 0.5,
+    "runs_dir": "runs",
+    "versions_dir": "registry"
+  },
+  "split_seed": 42,
+  "data_fingerprint": "2985b1501ec4d17ea5b1e5237b342b11e8e5f56bcf59e211edeae1af6d5d9030",
+  "code_version": "711669565da4bf78db5c3c1ca3f1b029efbb90bd",
+  "validation": {
+    "accuracy": 0.8366666666666667,
+    "precision": 0.7054263565891473,
+    "recall": 0.6026490066225165,
+    "f1": 0.65,
+    "tn": 822,
+    "fp": 76,
+    "fn": 120,
+    "tp": 182
+  },
+  "baseline": {
+    "accuracy": 0.7483333333333333,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tn": 898,
+    "fp": 0,
+    "fn": 302,
+    "tp": 0
+  },
+  "library_versions": {
+    "numpy": "2.2.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "PyYAML": "6.0.3",
+    "gradio": "6.5.1"
+  },
+  "split_sizes": [
+    3600,
+    1200,
+    1200
+  ],
+  "version": "v0001",
+  "model_sha256": "5e5b66dd695c6072484524e1a83c6f6e0106581326408e1e0e3411ba2894fee8"
+}

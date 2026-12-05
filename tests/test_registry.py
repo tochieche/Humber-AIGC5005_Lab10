@@ -4,6 +4,7 @@ import pytest
 
 from stationwatch.registry import load_version, save_version
 
+
 def test_two_versions_and_latest(tmp_path, trained_example):
     model, metadata = trained_example
     first = save_version(tmp_path, model, metadata)

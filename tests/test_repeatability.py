@@ -12,6 +12,6 @@ def test_same_seed_metrics_and_fingerprint():
     assert fingerprint(train_a) == fingerprint(train_b)
     first = score_model(fit_model(config, train_a), val_a, config.threshold)
     second = score_model(fit_model(config, train_b), val_b, config.threshold)
-    assert first ==second
+    assert first == second
     changed, _, _ = split_data(Config(seed=43))
     assert fingerprint(train_a) != fingerprint(changed)
