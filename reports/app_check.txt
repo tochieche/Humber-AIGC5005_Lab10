@@ -1,0 +1,17 @@
+StationWatch live Gradio check (local HTTP client, port 7860)
+MODEL_ROOT=registry; MODEL_VERSION=v0002
+
+1. Actual startup output:
+StationWatch serving v0002 on http://127.0.0.1:7860
+Running on local URL:  http://127.0.0.1:7860
+
+2. Actual API prediction (/respond):
+hour=8, weekday=1, temp_c=14, rain_mm=0, capacity=19, bikes_now=3,
+event_nearby=0, minutes_since_restock=360
+Chance of running empty: 70.10% | Warning: consider restocking
+
+3. Actual out-of-range request (same inputs, but hour=25):
+Input error: hour must be between 5 and 22.
+
+4. Actual startup with MODEL_VERSION=v9999:
+Startup error: Model version v9999 not found. Available: v0001, v0002
